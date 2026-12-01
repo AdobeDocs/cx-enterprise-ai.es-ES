@@ -16,14 +16,14 @@ role_v2:
     internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3ec1855f07f9e291fc7925059dec0d4a8ba5f3b0
+source-git-commit: 3d7d953c7a214bdfcf8fab3f81bf9fa2502dae55
 workflow-type: tm+mt
-source-wordcount: '561'
+source-wordcount: '576'
 ht-degree: 6%
 ---
 # Acerca de la IA en CX Enterprise
 
-[!DNL CX Enterprise Coworker] es un compañero auténtico de Adobe para la experiencia del cliente y el trabajo de marketing: usted describe un objetivo y su compañero de trabajo planifica, ejecuta y valida el trabajo en todas las aplicaciones de Adobe con su supervisión. El compañero se basa en las mismas dos formas de IA disponibles en CX Enterprise: **IA generativa**, a la que se le pide directamente que cree contenido u obtenga una respuesta, y **IA auténtica**, que planea y lleva a cabo trabajo de varios pasos, y organiza los agentes de Experience Platform especializados disponibles en sus aplicaciones con licencia en lugar de reemplazarlos.
+[!DNL CX Enterprise Coworker] es un compañero auténtico de Adobe para la experiencia del cliente y el trabajo de marketing: usted describe un objetivo y su compañero de trabajo planifica, ejecuta y valida el trabajo en todas las aplicaciones de Adobe con su supervisión. El motor de orquestación de Coworker es una evolución de Adobe Experience Platform Agent Orchestrator y funciona junto con los agentes de Experience Platform especializados disponibles en sus aplicaciones con licencia, en lugar de reemplazarlos. Las aplicaciones de Adobe CX Enterprise usan IA de dos formas complementarias: **IA generativa**, a la que se le pide que cree contenido directamente u obtenga una respuesta, y **IA auténtica**, que planea y lleva a cabo un trabajo de varios pasos en su nombre, bajo su supervisión.
 
 En los siguientes temas se describe dónde está disponible la IA genérica y auténtica en CX Enterprise hoy en día, y cómo se relacionan los colaboradores, el asistente de IA y los agentes de Experience Platform.
 
