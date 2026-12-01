@@ -16,14 +16,16 @@ role_v2:
     internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b3dc06bee6033c99b8c850e32e0f603be1fb49ed
+source-git-commit: 3d7d953c7a214bdfcf8fab3f81bf9fa2502dae55
 workflow-type: tm+mt
-source-wordcount: '500'
-ht-degree: 5%
+source-wordcount: '576'
+ht-degree: 6%
 ---
 # Acerca de la IA en CX Enterprise
 
-Las aplicaciones de Adobe CX Enterprise usan IA de dos formas complementarias: **IA generativa**, a la que se le pide que cree contenido directamente u obtenga una respuesta, y **IA auténtica**, que planea y lleva a cabo un trabajo de varios pasos en su nombre, bajo su supervisión. Los siguientes temas describen en términos generales dónde está disponible cada tipo de IA en CX Enterprise.
+[!DNL CX Enterprise Coworker] es un compañero auténtico de Adobe para la experiencia del cliente y el trabajo de marketing: usted describe un objetivo y su compañero de trabajo planifica, ejecuta y valida el trabajo en todas las aplicaciones de Adobe con su supervisión. El motor de orquestación de Coworker es una evolución de Adobe Experience Platform Agent Orchestrator y funciona junto con los agentes de Experience Platform especializados disponibles en sus aplicaciones con licencia, en lugar de reemplazarlos. Las aplicaciones de Adobe CX Enterprise usan IA de dos formas complementarias: **IA generativa**, a la que se le pide que cree contenido directamente u obtenga una respuesta, y **IA auténtica**, que planea y lleva a cabo un trabajo de varios pasos en su nombre, bajo su supervisión.
+
+En los siguientes temas se describe dónde está disponible la IA genérica y auténtica en CX Enterprise hoy en día, y cómo se relacionan los colaboradores, el asistente de IA y los agentes de Experience Platform.
 
 ## ¿Qué se cubre en esta sección?
 
@@ -52,4 +54,4 @@ El asistente de IA y los agentes de Experience Platform dan prioridad a la priva
 1. Lea **Créditos de IA para consumo** para comprender cómo se traduce el uso en costo, de manera que pueda establecer expectativas con finanzas y compras.
 1. Configure los permisos del tablero de **Supervisión de inteligencia artificial aplicada a la agencia** para su equipo de administración, de modo que la adopción y el uso sean visibles desde el primer día.
 1. Lea **Transparencia del contenido de IA generativa** para comprender qué divulgaciones se aplican automáticamente al contenido generado por IA que publican sus equipos.
-1. Póngase en contacto con su administrador de Adobe para completar los **Requisitos de acceso antes de comenzar** anteriores y, a continuación, dirija a los usuarios a [IA en aplicaciones de CX Enterprise](../home.md) para obtener instrucciones prácticas sobre el asistente de IA, Agent Orchestrator y CX Enterprise Coworker.
+1. Trabaje con su administrador de Adobe para completar los **requisitos de acceso antes de empezar** anteriores y, a continuación, dirija a los usuarios a [IA en aplicaciones de CX Enterprise](../home.md) para obtener instrucciones prácticas sobre el asistente de IA, Agent Orchestrator y [Compañero de trabajo de CX Enterprise](https://experienceleague.adobe.com/es/docs/coworker/content/home).
