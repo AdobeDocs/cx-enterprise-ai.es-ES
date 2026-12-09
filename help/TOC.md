@@ -5,10 +5,10 @@ user-guide-description: Aprenda a crear, configurar, integrar y ampliar el asist
 description: Obtenga información sobre las herramientas de IA en CX Enterprise. Mejore su conocimiento del producto y obtenga perspectivas operativas mediante la IA en CX Enterprise.
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: e37384909f970135bf01575808b27d0283b6e951
+source-git-commit: 4d94fdf16646e0f79084447c53448358b788d461
 workflow-type: tm+mt
-source-wordcount: '222'
-ht-degree: 20%
+source-wordcount: '219'
+ht-degree: 21%
 ---
 
 # IA en CX Enterprise {#experience-cloud-ai}
@@ -30,7 +30,6 @@ ht-degree: 20%
 - IA del agente {#agents}
   - [Agent Orchestrator](./agents/agent-orchestrator.md)
   - [Audience Agent](./agents/audience.md)
-  - [Data Insights Agent](./agents/cja-data-insights-agent.md)
   - [Agente de gestión de datos](./agents/data-management.md)
   - [Agente de experimento](./agents/agent-experiment.md)
   - [Agente de detección de campos](./agents/field-discovery-agent.md)
