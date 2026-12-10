@@ -2,9 +2,9 @@
 title: Información general sobre Adobe CX Coworker Gateway
 description: Adobe CX Coworker Gateway es el MCP unificado para Adobe CX Enterprise, que proporciona a los clientes de MCP una única conexión a las herramientas de producto compatibles.
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '469'
+source-wordcount: '451'
 ht-degree: 3%
 ---
 # Adobe CX Coworker Gateway {#mcp-overview}
@@ -38,12 +38,11 @@ En esta guía se documentan las siguientes herramientas de producto:
 
 | Herramientas de producto | Lo que expone a través del extremo | Disponibilidad | Documentación |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Real-Time CDP** | Audiencias, destinos, fuentes, áreas de nombres de identidad y estado de activación (solo lectura) | Beta | [Herramientas de Real-Time CDP](rtcdp-mcp.md) |
 | **Experience Platform** | Esquemas, conjuntos de datos, control de datos, servicio de consultas, eventos de auditoría, métricas de observabilidad y evaluaciones de comprobación de estado de zonas protegidas (solo lectura) | Beta | [Herramientas de Experience Platform](aep-mcp.md) |
 | **Journey Optimizer** | Campañas, recorridos y configuraciones de canal (solo lectura); plantillas de contenido, fragmentos, páginas de aterrizaje y contenido de mensajes en línea (lectura y escritura) | Beta | [Herramientas de Journey Optimizer](ajo-mcp.md) |
 | **Customer Journey Analytics** | Vistas de datos, dimensiones, métricas, informes, segmentos, intervalos de fechas, proyectos y audiencias (lectura y escritura) | Disponible | [Herramientas de Customer Journey Analytics](cja-mcp.md) |
 | **Adobe Analytics** | Grupos de informes, dimensiones, métricas, informes, segmentos, intervalos de fechas y proyectos de Workspace (lectura y escritura para componentes compatibles) | Disponible | [Herramientas de Adobe Analytics](analytics-mcp.md) |
-| **Workfront** | Herramientas de administración de trabajo para proyectos, tareas y flujos de trabajo de aprobación | Vista previa | [Servidor MCP de Workfront](https://experienceleague.adobe.com/es/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview) |
+| **Workfront** | Herramientas de administración de trabajo para proyectos, tareas y flujos de trabajo de aprobación | Vista previa | [Servidor MCP de Workfront](https://experienceleague.adobe.com/en/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview) |
 
 
 >[!NOTE]

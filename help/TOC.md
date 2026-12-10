@@ -5,9 +5,9 @@ user-guide-description: Aprenda a crear, configurar, integrar y ampliar el asist
 description: Obtenga información sobre las herramientas de IA en CX Enterprise. Mejore su conocimiento del producto y obtenga perspectivas operativas mediante la IA en CX Enterprise.
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: 4d94fdf16646e0f79084447c53448358b788d461
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '219'
+source-wordcount: '215'
 ht-degree: 21%
 ---
 
@@ -50,10 +50,9 @@ ht-degree: 21%
     - {hide-from-toc}[Instalar puerta de enlace de CX Coworker](./mcp/install.md)
     - {hide-from-toc}[Herramientas de contexto de sesión en CX Coworker Gateway](./mcp/context-tools.md)
   - Herramientas de producto {#mcp-product-tools}
-    - {hide-from-toc}[Herramientas de Real-Time CDP](./mcp/rtcdp-mcp.md)
     - {hide-from-toc}[Herramientas de Experience Platform](./mcp/aep-mcp.md)
     - {hide-from-toc}[Herramientas de Journey Optimizer](./mcp/ajo-mcp.md)
     - {hide-from-toc}[Herramientas de Customer Journey Analytics](./mcp/cja-mcp.md)
     - {hide-from-toc}[Herramientas de Adobe Analytics](./mcp/analytics-mcp.md)
-    - [Workfront](https://experienceleague.adobe.com/es/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview)
-    - [Target](https://experienceleague.adobe.com/es/docs/target/using/mcp/target-mcp)
+    - [Workfront](https://experienceleague.adobe.com/en/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview)
+    - [Target](https://experienceleague.adobe.com/en/docs/target/using/mcp/target-mcp)
