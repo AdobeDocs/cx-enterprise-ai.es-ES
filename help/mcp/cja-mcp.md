@@ -2,10 +2,10 @@
 title: Herramientas de Customer Journey Analytics en CX Coworker Gateway
 description: Descubra qué herramientas de Adobe Customer Journey Analytics están disponibles a través de Adobe CX Coworker Gateway.
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 3%
+source-wordcount: '670'
+ht-degree: 4%
 ---
 
 # Herramientas de Customer Journey Analytics en Adobe CX Coworker Gateway {#cja-mcp}
@@ -28,7 +28,7 @@ Las herramientas de Customer Journey Analytics admiten flujos de trabajo de aná
 
 >[!IMPORTANT]
 >
->A diferencia de las herramientas de producto de solo lectura [Real-Time CDP](rtcdp-mcp.md), [Experience Platform](aep-mcp.md) y [Journey Optimizer](ajo-mcp.md), las herramientas de Customer Journey Analytics incluyen operaciones de escritura. Pueden crear y actualizar segmentos, métricas calculadas, intervalos de fechas, proyectos y audiencias. Revise y valide todos los cambios iniciados por MCP antes de depender de ellos.
+>A diferencia de las herramientas de producto de solo lectura [!DNL Real-Time CDP], [Experience Platform](aep-mcp.md) y [Journey Optimizer](ajo-mcp.md), las herramientas de Customer Journey Analytics incluyen operaciones de escritura. Pueden crear y actualizar segmentos, métricas calculadas, intervalos de fechas, proyectos y audiencias. Revise y valide todos los cambios iniciados por MCP antes de depender de ellos.
 
 ## Herramientas disponibles {#mcp-tools}
 

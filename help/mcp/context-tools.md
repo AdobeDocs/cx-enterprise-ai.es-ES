@@ -2,9 +2,9 @@
 title: Herramientas de contexto de sesión en CX Coworker Gateway
 description: Obtenga información acerca de las herramientas principales que establecen la organización, la zona protegida y el contexto de vista de datos para todas las llamadas a la herramienta de puerta de enlace de CX Coworker.
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '656'
+source-wordcount: '653'
 ht-degree: 0%
 ---
 # Herramientas de contexto de sesión en Adobe CX Coworker Gateway {#mcp-core}
@@ -15,7 +15,7 @@ Adobe CX Coworker Gateway incluye un conjunto de herramientas de contexto de ses
 
 CX Coworker Gateway define el ámbito de cada llamada de herramienta a una organización activa de Adobe. Además, los requisitos de contexto dependen del producto:
 
-- **Los productos basados en Experience Platform** — las herramientas [Real-Time CDP](rtcdp-mcp.md), [Experience Platform](aep-mcp.md) y [Journey Optimizer](ajo-mcp.md) funcionan dentro de una zona protegida de Experience Platform. Establezca la zona protegida una vez por sesión con `core-set_sandbox`; los tres la comparten.
+- Las herramientas de **productos basados en Experience Platform** — [!DNL Real-Time CDP], [Experience Platform](aep-mcp.md) y [Journey Optimizer](ajo-mcp.md) funcionan dentro de una zona protegida de Experience Platform. Establezca la zona protegida una vez por sesión con `core-set_sandbox`; los tres la comparten.
 - **Otros productos**: los productos que no se hayan creado en Experience Platform no usan el contexto de zona protegida. Por ejemplo, las herramientas de [Customer Journey Analytics](cja-mcp.md) se resuelven con una vista de datos y las herramientas de [Adobe Analytics](analytics-mcp.md) se resuelven con los grupos de informes.
 
 Definir contexto una vez al principio de una sesión: las herramientas de producto individuales no cambian entre organizaciones, zonas protegidas o vistas de datos a mitad de la sesión.
