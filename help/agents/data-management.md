@@ -1,22 +1,22 @@
 ---
-title: Agente de administración de datos para Adobe Experience Platform
-description: Aprenda a utilizar el agente de administración de datos en CX Coworker para buscar y analizar conjuntos de datos de Adobe Experience Platform y administrar políticas de retención de lago de datos.
-source-git-commit: 8e28bb38bd27c1e57ac7c62f74196d146d8519ca
+title: Aptitudes agénticas de gestión de datos
+description: Aprenda a utilizar las habilidades agénticas de administración de datos en CX Coworker para buscar y analizar conjuntos de datos de Adobe Experience Platform y administrar políticas de retención de lago de datos.
+source-git-commit: 10195f0a847f11c0c4f7240a0f232c1d1cbe4968
 workflow-type: tm+mt
-source-wordcount: '1036'
+source-wordcount: '1032'
 ht-degree: 3%
 ---
-# Agente de gestión de datos
+# Aptitudes agénticas de gestión de datos {#data-management-agent}
 
 >[!AVAILABILITY]
 >
->El agente de gestión de datos está disponible para todos los clientes con acceso a Adobe CX Enterprise Coworker.
+>Las habilidades agénticas de administración de datos están disponibles para todos los clientes con acceso a Adobe CX Enterprise Coworker.
 
-Para comprender y administrar la retención del lago de datos para los conjuntos de datos de Evento de experiencia, utilice el Agente de administración de datos en CX Coworker. A medida que los conjuntos de datos de Experience Event en su lago de datos de Adobe Experience Platform aumentan, las consultas y los procesos descendentes pueden tardar más en completarse, mientras que los requisitos de retención se tornan más difíciles de administrar. Describa lo que desea lograr en lenguaje natural. El agente de administración de datos encuentra los conjuntos de datos de evento de experiencia relevantes, analiza su uso y modela la cantidad de datos que afectaría un período de retención propuesto. Cuando esté listo para actuar, le ayudará a establecer, cambiar o quitar una directiva de retención y le pedirá confirmación antes de que cambie algo.
+Para comprender y administrar la retención del lago de datos para sus conjuntos de datos de evento de experiencia, utilice las habilidades agénticas de administración de datos en CX Coworker. A medida que los conjuntos de datos de Experience Event en su lago de datos de Adobe Experience Platform aumentan, las consultas y los procesos descendentes pueden tardar más en completarse, mientras que los requisitos de retención se tornan más difíciles de administrar. Describa lo que desea lograr en lenguaje natural. Las habilidades buscan los conjuntos de datos de evento de experiencia relevantes, analizan su uso y modelan la cantidad de datos que afectaría un período de retención propuesto. Cuando esté listo para actuar, le ayudarán a establecer, cambiar o quitar una directiva de retención y le pedirán confirmación antes de que cambie algo.
 
-## Qué puede hacer el agente de gestión de datos {#what-the-data-management-agent-can-do}
+## Qué pueden hacer las habilidades agénticas de administración de datos {#what-the-data-management-agent-can-do}
 
-El agente de gestión de datos ofrece cuatro aptitudes.
+Están disponibles las cuatro habilidades agénticas de administración de datos siguientes.
 
 >[!NOTE]
 >
@@ -31,7 +31,7 @@ El agente de gestión de datos ofrece cuatro aptitudes.
 
 ## Ámbito: retención del lago de datos frente a otras herramientas de administración de datos {#scope}
 
-Utilice Data Management Agent cuando necesite buscar y analizar conjuntos de datos de Experience Event y establecer, cambiar o quitar una política de retención de lago de datos.
+Utilice habilidades agénticas de administración de datos cuando necesite buscar y analizar conjuntos de datos de eventos de experiencia y establecer, cambiar o quitar una política de retención de lago de datos.
 
 Si no está seguro de si una política de retención de lago de datos es la opción correcta para su objetivo, consulte [Elija la capacidad de administración del ciclo de vida de datos correcta](https://experienceleague.adobe.com/es/docs/experience-platform/data-lifecycle/choose-a-capability) para comparar las opciones de retención y eliminación disponibles.
 
@@ -47,36 +47,36 @@ Estas habilidades no administran las siguientes capacidades relacionadas:
 Antes de empezar, asegúrese de que dispone de lo siguiente:
 
 - Acceso a Adobe Experience Platform y a la zona protegida que contiene los conjuntos de datos que desea revisar.
-- Los permisos de Adobe Experience Platform necesarios para los conjuntos de datos y las acciones de retención que desea utilizar. El agente de gestión de datos utiliza los permisos de Experience Platform existentes y no concede acceso adicional. Consulte la [Información general sobre el control de acceso](https://experienceleague.adobe.com/es/docs/experience-platform/access-control/home) para ver cómo funcionan los permisos y las funciones de Adobe Experience Platform.
+- Los permisos de Adobe Experience Platform necesarios para los conjuntos de datos y las acciones de retención que desea utilizar. Las habilidades agénticas de administración de datos utilizan los permisos de Experience Platform existentes y no conceden acceso adicional. Consulte la [Información general sobre el control de acceso](https://experienceleague.adobe.com/es/docs/experience-platform/access-control/home) para ver cómo funcionan los permisos y las funciones de Adobe Experience Platform.
 - El complemento CXO de Adobe instalado en CX Coworker.
 
 Para obtener instrucciones sobre la instalación de complementos, consulte la [guía de la interfaz de usuario de Coworker](https://experienceleague.adobe.com/es/docs/coworker/content/chat/ui-guide).
 
-## Uso del agente de gestión de datos {#use-the-data-management-agent}
+## Uso de habilidades agénticas de gestión de datos {#use-the-data-management-agent}
 
-Interactúe con el agente de gestión de datos a través de CX Coworker utilizando un lenguaje natural. Describa su objetivo y luego perfeccione los resultados con preguntas de seguimiento.
+Interactúe con habilidades agénticas de gestión de datos a través de CX Coworker utilizando lenguaje natural. Describa su objetivo y luego perfeccione los resultados con preguntas de seguimiento.
 
 >[!NOTE]
 >
 >Antes de empezar, asegúrese de que está trabajando en el entorno limitado que contiene los conjuntos de datos que desea revisar.
 
-Para utilizar el agente de gestión de datos:
+Para utilizar habilidades agénticas de gestión de datos:
 
 1. Vaya a **[!UICONTROL CX Coworker]**. Para obtener más información, consulte la [Guía de la interfaz de usuario de Coworker](https://experienceleague.adobe.com/es/docs/coworker/content/chat/ui-guide).
 1. Introduzca una solicitud que describa lo que desea lograr.
 1. Revise los resultados y utilice preguntas de seguimiento para continuar con la investigación.
 
-Si una solicitud cambia una política de retención de lago de datos, el agente de gestión de datos muestra el impacto propuesto y requiere su confirmación antes de aplicar el cambio.
+Si una solicitud cambia una política de retención de lago de datos, las habilidades muestran el impacto propuesto y requieren su confirmación antes de aplicar el cambio.
 
 Para obtener un flujo de trabajo completo que identifique conjuntos de datos, analice el uso y el impacto de la retención y administre las políticas de retención del lago de datos, consulte [Administrar la retención del lago de datos](https://experienceleague.adobe.com/es/docs/coworker/content/chat/use-cases/data-management/manage-data-lake-retention).
 
-## Funcionamiento del agente de gestión de datos {#how-the-data-management-agent-works}
+## Funcionamiento de las habilidades agénticas de administración de datos {#how-the-data-management-agent-works}
 
-El agente de administración de datos utiliza cálculos determinísticos para analizar el uso del conjunto de datos, por lo que las mismas entradas producen el mismo nivel de uso. También calcula el impacto de la retención mediante programación en lugar de depender de estimaciones generadas por IA. El impacto en la retención sigue siendo una aproximación porque se basa en la distribución por edad de los datos. El agente recupera datos directamente desde los servicios de Adobe Experience Platform para proporcionar información actual sobre los conjuntos de datos.
+Las habilidades agénticas de administración de datos utilizan cálculos determinísticos para analizar el uso del conjunto de datos, por lo que las mismas entradas producen el mismo nivel de uso. También calculan el impacto en la retención mediante programación en lugar de depender de estimaciones generadas por IA. El impacto en la retención sigue siendo una aproximación porque se basa en la distribución por edad de los datos. Las habilidades recuperan datos directamente de los servicios de Adobe Experience Platform para proporcionar información actual sobre los conjuntos de datos.
 
 ## Limitaciones {#limitations}
 
-El agente de administración de datos puede identificar conjuntos de datos que pueden ser buenos candidatos para una política de retención de lago de datos, pero no decide si un conjunto de datos lo requiere. No se aplica, cambia ni elimina una directiva de retención sin su confirmación explícita.
+Las habilidades agénticas de administración de datos pueden identificar conjuntos de datos que pueden ser buenos candidatos para una política de retención de lago de datos, pero no deciden si un conjunto de datos lo requiere. No aplican, cambian ni eliminan una directiva de retención sin su confirmación explícita.
 
 ## Próximos pasos {#next-steps}
 
